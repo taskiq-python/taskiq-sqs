@@ -45,7 +45,7 @@ jobs:
       - name: Install dependencies
         run: uv sync --all-extras
       - name: Run the benchmarks
-        uses: CodSpeedHQ/action@4296e51e7041e24dadb86d1d6e8b9320d223dbe8 # v5.0.3
+        uses: CodSpeedHQ/action@61efe07e57e55bedeab750c434504de272a56e8c # v5.6.1
         with:
           mode: simulation
           run: uv run pytest tests/ --codspeed
